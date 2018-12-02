@@ -8,6 +8,7 @@
 - First
 - Last
 - Email
+- IsActive
 - *SiteId* (fk)
 
 ### Site:
