@@ -1,4 +1,4 @@
-## Functionality
+## Functionality/Design Specs
 
 ### Profile
 #### Public
