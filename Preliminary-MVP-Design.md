@@ -9,6 +9,7 @@
  - Last name
  - Username
  - Email
+ - IsActive
 #### Properties
  - Creation
  - Modification
