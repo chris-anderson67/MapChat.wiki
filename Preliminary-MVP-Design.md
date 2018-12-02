@@ -10,7 +10,7 @@
  - Username
  - Email
  - IsActive
-#### Properties
+#### Methods
  - Creation
  - Modification
  - Access
