@@ -8,7 +8,7 @@
 - First
 - Last
 - Email
-- <SiteId>
+- *SiteId*
 
 ### Site:
 - ID
@@ -19,12 +19,12 @@
 
 ### GroupChat:
 - ID
-- <ConversationId>
-- <UserId>
+- *ConversationId*
+- *UserId*
 
 ### Message:
 - ID
-- <ConversationId>
-- <UserId>
+- *ConversationId*
+- *UserId*
 - Timestamp
 - Text
